@@ -141,23 +141,6 @@
 
   <script>
     const GATE_ENDPOINT = "https://ngtkrtabbxrwduleenwn.supabase.co/functions/v1/site-sites-gate";
-    const sites = [
-      "https://nickg.si",
-      "https://314.nickg.si",
-      "https://ang.nickg.si",
-      "https://hikers.nickg.si",
-      "https://mylife.nickg.si",
-      "https://ocene.nickg.si",
-      "https://quest.nickg.si",
-      "https://slisi.nickg.si",
-      "https://terarij.nickg.si",
-      "https://time.nickg.si",
-      "https://tracker.nickg.si",
-      "https://weird.nickg.si",
-      "https://vodnik.nickg.si",
-      "https://zgo.nickg.si"
-    ];
-
     const form = document.getElementById("gate-form");
     const input = document.getElementById("gate-password");
     const button = document.getElementById("submit-button");
@@ -211,11 +194,11 @@
           body: JSON.stringify({ password: input.value })
         });
         const result = await response.json();
-        if (response.ok && result.ok && Array.isArray(result.passwords)) {
+        if (response.ok && result.ok && Array.isArray(result.passwords) && Array.isArray(result.links)) {
           localStorage.removeItem("site-list-lock-until");
           document.getElementById("gate").hidden = true;
           const linkList = document.getElementById("site-list");
-          for (const url of sites) {
+          for (const url of result.links {
             const item = document.createElement("li");
             const link = document.createElement("a");
             link.href = url;
