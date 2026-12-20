@@ -1,19 +1,260 @@
 <!doctype html>
-<html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://ngtkrtabbxrwduleenwn.supabase.co">
+  <title>My sites</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #10141d;
+      color: #ecf1fa;
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 48px 20px;
+      background: radial-gradient(ellipse at 50% -20%, #263858 0, #10141d 55%);
+    }
+    main { width: min(100%, 620px); margin: 0 auto; }
+    header { margin: 0 0 28px; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #92a9d2;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 3rem); letter-spacing: -.045em; }
+    .intro { margin: 10px 0 0; color: #aab5c8; line-height: 1.6; }
+    .panel {
+      padding: clamp(20px, 5vw, 30px);
+      border: 1px solid #293448;
+      border-radius: 20px;
+      background: rgba(22, 29, 42, .92);
+      box-shadow: 0 18px 55px rgba(0, 0, 0, .24);
+    }
+    label { display: block; margin-bottom: 8px; font-size: .9rem; font-weight: 650; }
+    .form-row { display: flex; gap: 10px; }
+    input {
+      min-width: 0;
+      flex: 1;
+      border: 1px solid #3a4961;
+      border-radius: 11px;
+      padding: 12px 14px;
+      background: #101722;
+      color: #f3f6fb;
+      font: inherit;
+      outline: none;
+    }
+    input:focus { border-color: #87a9ec; box-shadow: 0 0 0 3px rgba(107, 145, 221, .18); }
+    button {
+      border: 0;
+      border-radius: 11px;
+      padding: 0 18px;
+      background: #86a9ee;
+      color: #101826;
+      font: inherit;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: #a2bcf3; }
+    button:disabled { cursor: not-allowed; opacity: .6; }
+    #status { min-height: 1.5em; margin: 12px 0 0; color: #bdc9dc; font-size: .9rem; line-height: 1.5; }
+    #status.error { color: #ffaaa7; }
+    #content[hidden] { display: none; }
+    .section-title { margin: 0 0 12px; font-size: 1.05rem; }
+    .site-list, .password-list { margin: 0; padding: 0; list-style: none; }
+    .site-list { display: grid; gap: 8px; }
+    .site-list a {
+      display: block;
+      padding: 12px 14px;
+      border: 1px solid #2e3b51;
+      border-radius: 11px;
+      background: #151e2c;
+      color: #c6d7ff;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      transition: border-color .15s, background .15s, transform .15s;
+    }
+    .site-list a:hover { border-color: #728fca; background: #1a2638; transform: translateY(-1px); }
+    .password-section { margin-top: 25px; padding-top: 21px; border-top: 1px solid #293448; }
+    .password-list { display: grid; gap: 8px; }
+    .password-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: #111925;
+      color: #aab5c8;
+      font-size: .86rem;
+    }
+    .password-list code { color: #edf2fb; font: 600 .94rem ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .footnote { margin: 17px 0 0; color: #76849a; font-size: .8rem; line-height: 1.5; }
+    @media (max-width: 430px) {
+      body { padding: 30px 14px; }
+      .form-row { flex-direction: column; }
+      button { min-height: 44px; }
+    }
+  </style>
+</head>
 <body>
-<a href="https://nickg.si">https://nickg.si</a><br>
-<a href="https://314.nickg.si">https://314.nickg.si</a><br>
-<a href="https://ang.nickg.si">https://ang.nickg.si</a><br>
-<a href="https://hikers.nickg.si">https://hikers.nickg.si</a><br>
-<a href="https://mylife.nickg.si">https://mylife.nickg.si</a><br>
-<a href="https://ocene.nickg.si">https://ocene.nickg.si</a><br>
-<a href="https://quest.nickg.si">https://quest.nickg.si</a><br>
-<a href="https://slisi.nickg.si">https://slisi.nickg.si</a><br>
-<a href="https://terarij.nickg.si">https://terarij.nickg.si</a><br>
-<a href="https://time.nickg.si">https://time.nickg.si</a><br>
-<a href="https://tracker.nickg.si">https://tracker.nickg.si</a><br>
-<a href="https://weird.nickg.si">https://weird.nickg.si</a><br>
-<a href="https://vodnik.nickg.si">https://vodnik.nickg.si</a><br>
-<a href="https://zgo.nickg.si">https://zgo.nickg.si</a>
+  <main>
+    <header>
+      <p class="eyebrow">Private directory</p>
+      <h1>My sites</h1>
+      <p class="intro">Enter the access password to view the links and password list.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="gate-title">
+      <div id="gate">
+        <h2 class="section-title" id="gate-title">Unlock the list</h2>
+        <form id="gate-form">
+          <label for="gate-password">Access password</label>
+          <div class="form-row">
+            <input id="gate-password" name="password" type="password" autocomplete="current-password" required>
+            <button id="submit-button" type="submit">Unlock</button>
+          </div>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div id="content" hidden>
+        <h2 class="section-title">Links</h2>
+        <ul class="site-list" id="site-list"></ul>
+        <section class="password-section" aria-labelledby="password-title">
+          <h2 class="section-title" id="password-title">Password list</h2>
+          <ol class="password-list" id="password-list"></ol>
+        </section>
+        <p class="footnote">The first and last two entries are decoys and do not unlock any site.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const GATE_ENDPOINT = "https://ngtkrtabbxrwduleenwn.supabase.co/functions/v1/site-sites-gate";
+    const sites = [
+      "https://nickg.si",
+      "https://314.nickg.si",
+      "https://ang.nickg.si",
+      "https://hikers.nickg.si",
+      "https://mylife.nickg.si",
+      "https://ocene.nickg.si",
+      "https://quest.nickg.si",
+      "https://slisi.nickg.si",
+      "https://terarij.nickg.si",
+      "https://time.nickg.si",
+      "https://tracker.nickg.si",
+      "https://weird.nickg.si",
+      "https://vodnik.nickg.si",
+      "https://zgo.nickg.si"
+    ];
+
+    const form = document.getElementById("gate-form");
+    const input = document.getElementById("gate-password");
+    const button = document.getElementById("submit-button");
+    const status = document.getElementById("status");
+    let timerId = null;
+
+    function startLockout(seconds) {
+      const until = Date.now() + seconds * 1000;
+      localStorage.setItem("site-list-lock-until", String(until));
+      input.disabled = true;
+      button.disabled = true;
+      if (timerId) clearInterval(timerId);
+      const tick = () => {
+        const left = Math.max(0, Math.ceil((until - Date.now()) / 1000));
+        if (left <= 0) {
+          clearInterval(timerId);
+          timerId = null;
+          localStorage.removeItem("site-list-lock-until");
+          input.disabled = false;
+          button.disabled = false;
+          status.classList.remove("error");
+          status.textContent = "You can try again now.";
+          return;
+        }
+        const minutes = Math.floor(left / 60);
+        const secondsLeft = String(left % 60).padStart(2, "0");
+        status.classList.add("error");
+        status.textContent = "Locked after three incorrect attempts. Try again in " + minutes + ":" + secondsLeft + ".";
+      };
+      tick();
+      timerId = setInterval(tick, 1000);
+    }
+
+    const savedLock = Number(localStorage.getItem("site-list-lock-until"));
+    if (Number.isFinite(savedLock) && savedLock > Date.now()) {
+      startLockout(Math.ceil((savedLock - Date.now()) / 1000));
+    } else {
+      localStorage.removeItem("site-list-lock-until");
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      status.classList.remove("error");
+      status.textContent = "Checking…";
+      input.disabled = true;
+      button.disabled = true;
+      try {
+        const response = await fetch(GATE_ENDPOINT, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ password: input.value })
+        });
+        const result = await response.json();
+        if (response.ok && result.ok && Array.isArray(result.passwords)) {
+          localStorage.removeItem("site-list-lock-until");
+          document.getElementById("gate").hidden = true;
+          const linkList = document.getElementById("site-list");
+          for (const url of sites) {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = url;
+            link.textContent = url;
+            link.rel = "noopener noreferrer";
+            item.append(link);
+            linkList.append(item);
+          }
+          const passwordList = document.getElementById("password-list");
+          result.passwords.forEach((value, index) => {
+            const item = document.createElement("li");
+            const label = document.createElement("span");
+            const code = document.createElement("code");
+            label.textContent = "Entry " + (index + 1);
+            code.textContent = value;
+            item.append(label, code);
+            passwordList.append(item);
+          });
+          document.getElementById("content").hidden = false;
+          return;
+        }
+        input.value = "";
+        input.disabled = false;
+        button.disabled = false;
+        input.focus();
+        if (result.locked) {
+          startLockout(result.retry_after || 1800);
+        } else {
+          status.classList.add("error");
+          const left = Number(result.attempts_left || 0);
+          status.textContent = "Incorrect password. " + left + " attempt" + (left === 1 ? "" : "s") + " left before lockout.";
+        }
+      } catch {
+        input.disabled = false;
+        button.disabled = false;
+        status.classList.add("error");
+        status.textContent = "Could not reach the unlock service. Please try again.";
+      }
+    });
+  </script>
 </body>
 </html>
