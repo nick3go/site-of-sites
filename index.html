@@ -198,7 +198,7 @@
           localStorage.removeItem("site-list-lock-until");
           document.getElementById("gate").hidden = true;
           const linkList = document.getElementById("site-list");
-          for (const url of result.links {
+          for (const url of result.links) {
             const item = document.createElement("li");
             const link = document.createElement("a");
             link.href = url;
